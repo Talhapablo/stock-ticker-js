@@ -1,0 +1,26 @@
+body {
+    background-color: grey;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: white;
+}
+
+.G {
+    color: rgb(76, 253, 76);
+}
+
+button {
+    color: white;
+    background-color: green;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+}
